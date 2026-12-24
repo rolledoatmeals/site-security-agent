@@ -1,0 +1,6 @@
+{
+  "name": "shop-sample",
+  "private": true,
+  "type": "commonjs",
+  "scripts": { "test": "node --test" }
+}
