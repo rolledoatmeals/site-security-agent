@@ -1,0 +1,5 @@
+[
+  { "id": 1, "owner": 1, "amount": 120, "memo": "Alice: hosting, March" },
+  { "id": 2, "owner": 2, "amount": 940, "memo": "Bob: consulting, private" },
+  { "id": 3, "owner": 1, "amount": 60, "memo": "Alice: domain renewal" }
+]

@@ -1,0 +1,7 @@
+{
+  "name": "payment-webhook",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "test": "node --test", "report": "node scripts/report.js" },
+  "dependencies": { "lodash": "4.17.15" }
+}

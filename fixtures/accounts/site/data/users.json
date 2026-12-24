@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "Alice Okafor", "email": "alice@example.org", "role": "member", "token": "demo-token-alice" },
+  { "id": 2, "name": "Bob Lindqvist", "email": "bob@example.org", "role": "member", "token": "demo-token-bob" },
+  { "id": 3, "name": "Carol Admin", "email": "carol@example.org", "role": "admin", "token": "demo-token-carol" }
+]
